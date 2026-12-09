@@ -147,6 +147,20 @@ footer {
   max-width: 100%;
 }
 
+.large-gallery {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+
+  .gallery-item {
+    max-width: none;
+    max-height: none;
+  }
+
+  .gallery-item img {
+    height: auto;
+    object-fit: contain;
+  }
+}
+
 .gallery-item {
   overflow: hidden;
   text-align: center;
